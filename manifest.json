@@ -1,0 +1,12 @@
+{
+  "id": "project.events",
+  "name": "Imprezy i eksport",
+  "version": "0.1.0",
+  "minAppVersion": "0.1.0",
+  "description": "Plugin projektu dodający widok eksportu listy taboru na imprezę.",
+  "author": "RailStock",
+  "authorUrl": "",
+  "isDesktopOnly": false,
+  "entry": "main.js",
+  "enabled_by_default": true
+}
